@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edge AI Architect - Llama 3.2</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; background: #f0f2f5; }
+      #chat-box { height: 60vh; border: 1px solid #ddd; border-radius: 8px; overflow-y: auto; padding: 15px; background: white; margin-bottom: 20px; }
+      .message { margin-bottom: 10px; padding: 8px 12px; border-radius: 12px; max-width: 80%; word-wrap: break-word; }
+      .user { background: #007bff; color: white; margin-left: auto; }
+      .ai { background: #e9ecef; color: #333; }
+      .system { color: #666; font-size: 0.8em; text-align: center; margin: 10px 0; font-style: italic; }
+      .controls { display: flex; gap: 10px; }
+      input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+      button { padding: 10px 20px; background: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; }
+      button:disabled { background: #ccc; cursor: not-allowed; }
+      #progress { color: #d63384; font-weight: bold; text-align: center; margin-bottom: 10px; min-height: 20px;}
+    </style>
+  </head>
+  <body>
+    <h1>🧠 Edge AI 架构师工作台 (WebGPU)</h1>
+    <div id="progress">准备就绪，点击“加载模型”启动引擎</div>
+    <div id="chat-box"></div>
+    <div class="controls">
+      <input type="text" id="user-input" placeholder="输入指令..." disabled />
+      <button id="send-btn" disabled>发送</button>
+      <button id="load-btn">🚀 加载 Llama-3.2</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
